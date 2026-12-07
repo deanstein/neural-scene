@@ -1,2 +1,2 @@
-# neural-scene-model
-Neural scene models combining architectural geometry, real-world imagery, and generative rendering.
+# neural-scene
+Neural scene technology combining architectural geometry, real-world imagery, and generative rendering.
